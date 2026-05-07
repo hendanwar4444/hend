@@ -1,0 +1,54 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Css/style3.css">
+   
+ </head>
+ <body>
+     <header>
+     <nav class="nav">
+        <ul>
+   <li><a href="home.html"> الصفحة الئيسية </a></li> 
+   <li> <a href="login.html"> تسجيل الدخول </a></li> 
+    </ul>
+   </nav> 
+</header>
+<div>
+<form> 
+    <h1>انشاء حساب</h1>
+    <input type="text" placeholder="الاسم" id="name">
+    <input type="number" placeholder="العمر" id="number">
+    <input type="email" placeholder="البريد الالكتروني " id="emile">
+    <input type="password" placeholder="كلمة المرور " id="password"> 
+    <input type="password" placeholder="تاكيد كلمة المرور " id="password1">
+     <button type="button"  onclick="CheckForm()"> انشاء حساب </button>
+    <p id="message"></p>
+</form>       
+</div>
+
+    <div class="div2">
+    <span>هل لديك حساب بالفعل؟ </span>
+     <a href="login.html">Login</a>
+</div>
+    <!-- <script>
+        function CheckForm()
+{
+ const name = document.getElementById("name").value;
+ const age = document.getElementById("number").value
+ const email= document.getElementById("email").value;
+ const password= document.getElementById("password").value;
+ const confirmpassword= document.getElementById("password1").value; 
+ const message= document.getElementById("message"); 
+ if (name===""|| age==="" ||email===""|| password==="" || confirmpassword==="" ){
+ message.innerText="يرجى تعبئة النص";
+ }else{
+     message.innerText="يرجى تعبئة النص";
+ }
+}
+    </script> -->
+    
+ </body>
+ </html>

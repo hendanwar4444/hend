@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function CheckForm()
+{
+ const name = document.getElementById("name").value;
+ const age = document.getElementById("number").value
+ const email= document.getElementById("email").value;
+ const password= document.getElementById("pass").value;
+ const confirmpassword= document.getElementById("pass1").value; 
+ const message= document.getElementById("message"); 
+ if (name===""|| age==="" ||email===""|| password===""||confirmpassword==="")
+    {
+ message.innerText="يرجى تعبئة النص";}
+else{
+       localStorage.setItem ("emile", email);
+    localStorage.setItem ("text", name);
+    localStorage.setItem ("password", pass);
+
+     message.innerText("تم انشاء حساب بنجاح ");
+     setTimeout(()=>{
+        window.location.href="login.html";
+     },1000
+
+     )
+ }
+}
+</script>
+<body>
+    <form>
+         <h1>انشاء حساب</h1>
+    <input  id="name"type="text" placeholder="الاسم" >
+    <input id="number" type="number" placeholder="العمر" >
+    <input id="email"type="email" placeholder="البريد الالكتروني ">
+    <input id="pass"type="password" placeholder="كلمة المرور " > 
+    <input id="pass1"type="password" placeholder="تاكيد كلمة المرور " >
+    <button type="button" onclick="CheckForm()">انشاء حساب</button>
+    <p id="message"></p>
+    </form>
+</body>
+</html>

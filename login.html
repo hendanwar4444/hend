@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Css/style2.css">
+
+</head>
+<header>
+     <nav class="nav">
+        <ul>
+   <li><a href="home.html"> الصفحة الئيسية </a></li> 
+   <li> <a href="login.html"> تسجيل الدخول </a></li> 
+    <li><a href="Register.html"> انشاء حساب</a></li> 
+    </ul>
+   </nav> 
+</header>
+<script>
+function CheckForm()
+ {
+ const saved =localStorage.getItem("email")
+  const saved1 =localStorage.getItem("password");
+  
+  const message= document.getElementById("message"); 
+ 
+  
+  if (email===saved||password===saved1)
+    {
+  message.innerText="  تم تسجيل الدخول بنجاح";}
+ else {
+globalThis("email");
+ }
+}
+</script>
+<body>
+    
+      
+        <form>
+            <div class="div1">
+    <h1>تسجيل دخول</h1>
+    <input type="email" placeholder="البريد الالكتروني " id="email">
+    <input type="password" placeholder="كلمة المرور " id="pass">
+    <button type="button" onclick="CheckForm()">نسجيل دخول</button>
+     <p id="message"> </p>
+    </div>
+
+    <div class="div2">
+       
+    <span>ليس لديك حساب</span>
+     <a href="Register.html">انشاءحساب</a>
+     </form>
+</div>
+   
+</body>
+</html>
